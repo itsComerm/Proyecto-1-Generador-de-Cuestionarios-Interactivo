@@ -3,7 +3,7 @@ accion = 0
 def imprimir_menu():
     print("MENÚ ----------------------")
     print("1 - Empezar cuestionario")
-    print("2 - Ranking (opcional)")
+    print("2 - Ranking")
     print("3 - Salir")
     print("---------------------------")
 
